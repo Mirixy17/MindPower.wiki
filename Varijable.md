@@ -10,7 +10,7 @@ primjeri:
 ***
 
 
-Prilikom deklaracije varijablama se moze dodijeliti vrijednost operatorom `operator=`
+Prilikom deklaracije varijablama se moze dodijeliti vrijednost operatorom [`operator=`](https://en.cppreference.com/w/cpp/language/copy_assignment)
 
 primjeri:
 
