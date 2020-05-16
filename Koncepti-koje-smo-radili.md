@@ -1,1 +1,0 @@
-* [Varijable](https://github.com/Mirixy17/MindPower/wiki/Varijable)
