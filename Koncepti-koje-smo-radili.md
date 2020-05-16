@@ -1,1 +1,1 @@
-Welcome to the MindPower wiki!
+* Varijable
