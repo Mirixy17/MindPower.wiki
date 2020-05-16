@@ -23,6 +23,7 @@ int drugi_broj = 6;
 int suma = prvi_broj + drugi_broj;
 ```
 
-
+Relevantni linkovi:
+* [https://www.w3schools.com/cpp/cpp_variables.asp](https://www.w3schools.com/cpp/cpp_variables.asp)
 
 
