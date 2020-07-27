@@ -20,3 +20,59 @@ main() je GLAVNA FUNKCIJA, izvođenje svakog programa počinje naredbama koje se
 <iostream> je datoteka zaglavlja, header file
 _using namespace std_ i _using namespace_ - namespace - imenik, std - imenik + funkcije iz iostream
 Imenici uvedeni da se izbjegne istoimenih razlicitih funkcija iz razlicitih biblioteka
+
+
+
+
+
+
+
+
+`#include <iostream>`
+`using namespace std;`
+
+`int main()`
+`{`
+	`**int a, b, c;**`
+
+	`cout << "Upisi prvi broj:";`
+	`cin >> a;`
+
+	`cout << "Upisi drugi broj:";`
+	`cin >> b;`
+
+	`c = a + b;`
+
+	`cout << "Njihov zbroj je:" << c << endl;`
+
+`}`
+
+kljucnom rijeci int deklarirali smo _a, b i c_ kao cijelobrojne, tipa int. Deklaracijom smo pridijelili simbolicko, nama razumljivo i lako pamtljivo ime memorijskom prostoru u koji ce se pohranjivati vrijednost tih varijabli. 
+
+cin - definiran u iostreamu. Podaci s tipkovnice upucuju se u memoriju varijabli 
+
+raspon int varijabli - 32767 -  -32768 - unos veceg/manjeg broja daje krivi rezultat.
+
+komentari //  , /*  */  
+
+
+`int main()`
+`{`
+	`// pogreska: nepravilno razdvojeni niz`
+	`cout << "Pojavom jezika C++ ostvaren je \`
+		     `tisucljeci san programera" << endl;`
+	`return 0;`
+
+`}`
+
+Backslash \  - da uoci da se niz nastavlja u drugom redu
+bolja alternativa
+
+int main()
+{
+	// pogreska: nepravilno razdvojeni niz
+	cout << "Pojavom jezika C++ ostvaren je "
+		     "tisucljeci san programera" << endl;
+	return 0;
+
+}
