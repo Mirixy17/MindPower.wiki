@@ -28,24 +28,24 @@ Imenici uvedeni da se izbjegne istoimenih razlicitih funkcija iz razlicitih bibl
 
 
 
-`#include <iostream>`
-`using namespace std;`
+``#include <iostream>``
+``using namespace std;``
 
-`int main()`
-`{`
-	`**int a, b, c;**`
+``int main()``
+``{``
+	``**int a, b, c;**``
 
-	`cout << "Upisi prvi broj:";`
-	`cin >> a;`
+	``cout << "Upisi prvi broj:";``
+	``cin >> a;``
 
-	`cout << "Upisi drugi broj:";`
-	`cin >> b;`
+	``cout << "Upisi drugi broj:";``
+	``cin >> b;``
 
-	`c = a + b;`
+	``c = a + b;``
 
-	`cout << "Njihov zbroj je:" << c << endl;`
+	``cout << "Njihov zbroj je:" << c << endl;``
 
-`}`
+``}``
 
 kljucnom rijeci int deklarirali smo _a, b i c_ kao cijelobrojne, tipa int. Deklaracijom smo pridijelili simbolicko, nama razumljivo i lako pamtljivo ime memorijskom prostoru u koji ce se pohranjivati vrijednost tih varijabli. 
 
