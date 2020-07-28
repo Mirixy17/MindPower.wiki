@@ -13,7 +13,7 @@
 
 Int main():
 
-main() je GLAVNA FUNKCIJA, izvođenje svakog programa počinje naredbama koje se nalaze u njoj, svaki program mora imati točno jednu main() funkciju int = integer - cijeli broj, on ispred _main() _ukazuje na to da ce main() po zavrsetku izvođenja naredbi i funkcija vratiti cijeli broj main() se pokreće iz nekog operacijskog sustava što znači da se njegov rezultat vraća operacijskom sustavu () - unutar njih trebali bi doći opisi podataka koji se iz operacijskog sustava prenose u main() ti podaci = argumenti ili parametri int main() (int argc, char*arg[]) **argc 1. argument i broj parametra koji se prenosi programu iz radne okoline unutar koje je program pokrenut ** OVA ZADNJA 3 REDA UOPCE NE RAZUMIJEM!!!
+main() je GLAVNA FUNKCIJA, izvođenje svakog programa počinje naredbama koje se nalaze u njoj, svaki program mora imati točno jednu main() funkciju int = integer - cijeli broj, on ispred _main() _ukazuje na to da ce main() po zavrsetku izvođenja naredbi i funkcija vratiti cijeli broj main() se pokreće iz nekog operacijskog sustava što znači da se njegov rezultat vraća operacijskom sustavu () - unutar njih trebali bi doći opisi podataka koji se iz operacijskog sustava prenose u main() ti podaci = argumenti ili parametri int main() (int argc, char*arg[]) **argc 1. argument i broj parametra koji se prenosi programu iz radne okoline unutar koje je program pokrenut ** 
 
 {} - blok naredbi, ; - kraj naredbe, nakon toga nove
 #include <iostream>  - ukljucivanje biblioteke <iostream>, u njoj nalazi se izlazni tok _output stream_ te funkcije koje omogucavaju ispis podataka. Nije naredba C++-a vec pretprocesorskoj naredbi, sve PPC naredbe pocinju znakom #
@@ -76,3 +76,56 @@ int main()
 	return 0;
 
 }
+
+
+#include <iostream> 
+
+using namespace std;
+
+int main()
+{
+	// pogreska: nepravilno razdvojeni niz
+
+	cout << "Pojavom jezika C++ ostvar"
+"en je tisucljeci san programera" << endl;
+
+	return 0;
+
+}
+
+
+
+Moguce je vise naredbi napisati u jednom retku ali je jako NECITLJIVO:
+
+#include <iostream> 
+
+using namespace std;
+
+int main()
+{
+	int a, b, c; cout << "Upisi prvi broj:"; cin >> a;
+	cout << "Upisi drugi broj"; cin >> b; c = a + b;
+	cout << "Njihov zbroj je:" << c << endl;
+	return 0;
+
+}
+
+2. OSNOVNI TIPOVI PODATAKA
+
+Programi u sebi sadrze podatke - nepromijenjive - KONSTANTE i promijenjive - VARIJABLE (predstavljaju se simbolicki - imenom varijable)
+Svaki podatak ima tip koji govori kako se pohranjuje u memoriju, koji su rasponi vrijednosti, kakve su operacije moguce. Razlikujemo cjelobrojne, realne, logicke i pokazivacke podatke.
+
+Identifikatori - A-Z, 0-9, '_' (underscore), 1. znak mora biti slovo ili underscore, ne smije biti jednak kljucnoj rijeci iz tablice 2.1 ili alt. operatorima iz 2.2,no moze biti dio npr. moj_int_, izbjegavati pocinjati sa __ ili celikim slovima (rezervirano za std biblioteke _ _FILE_ _), ne koristiti dijakriticke znakove. C++ razlikuje velika i mala slova, MalaMiriam malaMiriam su razliciti nazivi   
+
+
+Svaki program sastoji se od niza naredbi koje mijenjaju vrijednosti objekta pohranjenih u memoriji racunala. Racunalo dijelove memorije u kojima su smjesteni objekti razlikuje pomocu pripadajuce memorijske adrese = simbolicki nazivi. Objekt - dio memorije u koji je pohranjena vrijednost u binarnom obliku. Tip objekta odredjuje raspored bitova prema kojem je taj objekt pohranjen. 
+
+
+Jednostavni objekti - pamte jedan cijeli ili realni broj - varijable. Da bi se pravilno preveo kod varijablu treba deklarirati - odrediti njen tip
+int a, b, c; - varijable a, b i c su cjelobrojne, varijable postaj realna zbiljnost tek kada im se pristupi, tj pridruzi vrijednost - 
+a = 2; b = a; c = a + b;
+
+int a(2);
+int b(a);
+koristi se za inacijalizaciju slozenih korisnicki definiranih tipova koji iziskuju dva ili vise parametra prilikom inicijalizacije (pogledati poglavlje razredi)
+
