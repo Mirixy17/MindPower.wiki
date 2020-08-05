@@ -129,3 +129,68 @@ int a(2);
 int b(a);
 koristi se za inacijalizaciju slozenih korisnicki definiranih tipova koji iziskuju dva ili vise parametra prilikom inicijalizacije (pogledati poglavlje razredi)
 
+l vrijednosti
+
+(tip) int (varijabla) i = 5; (inicijalizirana vrijednost)
+i = i + 3;
+
+#include <iostream> 
+
+using namespace std;
+
+int main()
+{
+	int i = 5;
+	i = i + 3;
+
+	cout << i;
+}
+
+rezultat je 8
+
+dozvoljeno vise operatora pridruzivanja u istoj naredbi
+a=b=c=0;
+
+Brojevi: cijeli (integers - mijenja vrijednost u memoriji zauzima 2 bytea tj 16 bitova = predznak + 15 bitova za pohranu vrijednosti) i realni (floating)
+
+varijablom tipa int se moze obuhvatiti sve brojeve od -2 na 15tu =  - 32768 najmanji do 2 puta na 15tu - 1 = 32767 najveci
+Ako je potreba za veci opseg  - Long int ili Long
+
+Cjelobrojne konstante se mogu u izvornom kodu prikazati u razlicitim brojevnim sustavima:
+dekadski (0-9), oktalni (0-8) i heksadekadski (0 -F)
+Binarni - puno prostora
+oktalna konstanta int dosada = 010;
+heksadekadska int nepotrebno? = 0x0C;
+
+#include <iostream> 
+
+using namespace std;
+
+int main()
+{
+	int i = 32;
+
+	cout << i << endl;
+
+	i = 040;
+	cout << i << endl;
+
+	i = 0x20;
+
+	cout << i << endl;
+}
+
+ISPISUJE tri puta 32
+
+Float - tip varijable za decimalne brojeve (+e), ogranicene na 7 decimalnih mjesta, ako je dulji samo ga ne ispise do kraja
+
+
+
+
+
+
+
+Operator dodjele tipa: static_cast - promjena tipa varijable
+<     >  - tip u koji zelimo pretvoriti 
+izraz unutar zagrada koji slijedi
+
