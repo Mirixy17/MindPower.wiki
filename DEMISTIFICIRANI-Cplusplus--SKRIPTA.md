@@ -13,7 +13,11 @@
 
 Int main():
 
-main() je GLAVNA FUNKCIJA, izvođenje svakog programa počinje naredbama koje se nalaze u njoj, svaki program mora imati točno jednu main() funkciju int = integer - cijeli broj, on ispred _main() _ukazuje na to da ce main() po zavrsetku izvođenja naredbi i funkcija vratiti cijeli broj main() se pokreće iz nekog operacijskog sustava što znači da se njegov rezultat vraća operacijskom sustavu () - unutar njih trebali bi doći opisi podataka koji se iz operacijskog sustava prenose u main() ti podaci = argumenti ili parametri int main() (int argc, char*arg[]) **argc 1. argument i broj parametra koji se prenosi programu iz radne okoline unutar koje je program pokrenut ** 
+main() je GLAVNA FUNKCIJA, izvođenje svakog programa počinje naredbama koje se nalaze u njoj, svaki program mora imati točno jednu main() funkciju 
+int = integer - cijeli broj, on ispred _main() _ukazuje na to da ce main() po zavrsetku izvođenja naredbi i funkcija vratiti cijeli broj
+ main() se pokreće iz nekog operacijskog sustava što znači da se njegov rezultat vraća operacijskom sustavu 
+() - unutar njih trebali bi doći opisi podataka koji se iz operacijskog sustava prenose u main() 
+ti podaci = argumenti ili parametri int main() (int argc, char*arg[]) **argc 1. argument i broj parametra koji se prenosi programu iz radne okoline unutar koje je program pokrenut ** 
 
 {} - blok naredbi, ; - kraj naredbe, nakon toga nove
 #include <iostream>  - ukljucivanje biblioteke <iostream>, u njoj nalazi se izlazni tok _output stream_ te funkcije koje omogucavaju ispis podataka. Nije naredba C++-a vec pretprocesorskoj naredbi, sve PPC naredbe pocinju znakom #
@@ -184,13 +188,97 @@ ISPISUJE tri puta 32
 
 Float - tip varijable za decimalne brojeve (+e), ogranicene na 7 decimalnih mjesta, ako je dulji samo ga ne ispise do kraja
 
+broj PI i slicne matematicke konstante su definirane u biblioteci cmath
+double ako float nije dovoljan, long double isto
+climits - biblioteke za cjelobrojne  
+cfloats- za decimalne
+
+INT_MIN INT_MAX u climits jednake najvecoj negativnoj i najvecoj pozitivnoj vrijednosti brojeva tipa INT
+
+
+Aritmeticki operatori
+***
+unarni - djeluju samo na jedan objekt
+binarni - neophodna dva objekta
+
+int main()
+{
+
+	int i = 1;
+
+	cout << i++;
+
+}
+
+- ispisuje 1 - 
+
+
+int main()
+{
+
+	int i = 1;
+
+	cout << ++i;
+
+}
+
+- ispisuje 2
+
+
+{
+
+	int i = 1;
+
+	cout << ++i;
+	cout << i;
+
+
+}
+
+- ispisuje 22
+
+
+
+{
+
+	int i = 1;
+
+	cout << i++;
+	cout << i;
+
+
+}
+
+
+- ispisuje 12
+
+
+int main()
+{
+
+	int a = 5;
+	int b = 2;
+
+	cout << a%b;
+
+
+}
+
+
+- modulo vraca ostatak dijeljenja dva cijela broja
+
+
+za potenciranje koristi se pow() iz cmath
+
+Brojcani prelijev: pojava kada uslijed neke operacije rezultat nadmasi opseg koji doticni tip objekta pokriva
+***
 
 
 
 
-
-
-Operator dodjele tipa: static_cast - promjena tipa varijable
+Operator dodjele tipa: 
+***
+static_cast - promjena tipa varijable
 <     >  - tip u koji zelimo pretvoriti 
 izraz unutar zagrada koji slijedi
 
