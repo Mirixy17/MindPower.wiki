@@ -273,7 +273,67 @@ za potenciranje koristi se pow() iz cmath
 Brojcani prelijev: pojava kada uslijed neke operacije rezultat nadmasi opseg koji doticni tip objekta pokriva
 ***
 
+int main()
+{
 
+	int i = 3;
+	float a = 0.5;
+
+	cout << a * i;
+
+
+}
+
+a = 1.5 jer je float slozeniji tip i pretvara se prvo u float
+
+
+
+
+
+{
+
+	int brojnik = 1;
+	int nazivnik = 4;
+	float kvocijent = brojnik / nazivnik;
+
+	cout << kvocijent;
+
+
+}
+
+
+rezultat je 0.25 a ispisuje se samo 0 zato sto su obje varijable cijelobrojne pa prevoditelj zanemaruje decimale
+
+rijesenje - pisati brojeve s tockom, cak i kad nemaju decimalna mjesta 
+
+int main()
+{
+
+	float kvocijent = 3. / 2.;
+
+	cout << kvocijent;
+
+
+}
+
+ispisuje 1.5
+
+
+
+
+{
+
+	int a = 10;
+	float b = 10;
+
+	cout << a / 3 << endl;
+	cout << b / 3 << endl;
+
+}
+
+
+
+ispisuje 3 i 3,3333
 
 
 Operator dodjele tipa: 
